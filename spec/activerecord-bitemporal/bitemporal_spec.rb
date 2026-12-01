@@ -3118,6 +3118,43 @@ RSpec.describe ActiveRecord::Bitemporal do
     end
   end
 
+  describe "#bitemporal_build_destroy_record" do
+    let(:from) { time_current }
+    let(:to) { from + 10.days }
+    let(:created_at) { 1.day.ago.round(6) }
+    let!(:employee) do
+      Employee.create!(name: "Jone", valid_from: from, valid_to: to, transaction_from: created_at)
+    end
+
+    subject { employee.__send__(:bitemporal_build_destroy_record, target_datetime: from + 5.days) }
+
+    it "returns a new record duplicated from the record valid at target_datetime" do
+      aggregate_failures do
+        expect(subject).to be_new_record
+        expect(subject).to have_attributes(
+          id: nil,
+          bitemporal_id: employee.bitemporal_id,
+          name: "Jone",
+          valid_from: from,
+          valid_to: to,
+          transaction_from: created_at,
+        )
+      end
+    end
+
+    it "is used by #destroy to build the record saved as the state at destruction" do
+      allow(employee).to receive(:bitemporal_build_destroy_record).and_wrap_original do |original, **kwargs|
+        original.call(**kwargs).tap { |record| record.name = "Tom" }
+      end
+
+      Timecop.freeze(from + 5.days) do
+        employee.destroy
+
+        expect(Employee.find_at_time(from + 1.day, employee.id)).to have_attributes(name: "Tom")
+      end
+    end
+  end
+
   describe "#previously_force_updated?" do
     let(:employee) { Employee.create!(name: "Jone") }
 

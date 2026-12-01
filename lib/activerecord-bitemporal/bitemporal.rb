@@ -475,7 +475,7 @@ module ActiveRecord
             operated_at ||= Time.current
             target_datetime = valid_datetime || operated_at
 
-            duplicated_instance = self.class.find_at_time(target_datetime, self.id).dup
+            duplicated_instance = bitemporal_build_destroy_record(target_datetime: target_datetime)
 
             @destroyed = update_transaction_to(operated_at)
             @previously_force_updated = force_update?
@@ -641,6 +641,10 @@ module ActiveRecord
         end
 
         [current_valid_record, before_instance, after_instance]
+      end
+
+      def bitemporal_build_destroy_record(target_datetime:)
+        self.class.find_at_time(target_datetime, self.id).dup
       end
     end
 
