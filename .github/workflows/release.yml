@@ -29,4 +29,4 @@ jobs:
           ruby-version: ruby
           rubygems: latest
           bundler-cache: true
-      - uses: rubygems/release-gem@v1.4.2
+      - uses: rubygems/release-gem@v1.5.0
