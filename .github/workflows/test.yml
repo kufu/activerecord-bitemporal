@@ -28,6 +28,7 @@ jobs:
           - rails_7.2
           - rails_8.0
           - rails_8.1
+          - rails_8.1_globalid_1.4
     services:
       postgres:
         image: postgres:14
