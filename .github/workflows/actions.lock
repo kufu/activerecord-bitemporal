@@ -8,14 +8,14 @@ workflows:
         - 'codespell-project/actions-codespell@v2.2'
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.346.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.346.0'
         - 'rubygems/release-gem@v1.5.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.346.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -27,9 +27,9 @@ dependencies:
         commit: 'sha1-8f01853be192eb0f849a5c7d721450e7a467c579'
         owner_id: 39140587
         repo_id: 263411323
-    'ruby/setup-ruby@v1.345.0':
-        ref: 'v1.345.0'
-        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
+    'ruby/setup-ruby@v1.346.0':
+        ref: 'v1.346.0'
+        commit: 'sha1-13841a643d859a0b8166ebb0211afbf488121be4'
         owner_id: 210414
         repo_id: 231208785
     'rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f':
