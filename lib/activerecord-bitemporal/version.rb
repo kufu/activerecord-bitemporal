@@ -2,6 +2,6 @@
 
 module ActiveRecord
   module Bitemporal
-    VERSION = "7.0.2"
+    VERSION = "8.0.0"
   end
 end

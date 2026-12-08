@@ -16,6 +16,57 @@
 
 ### Chores
 
+## 8.0.0
+
+### Breaking Changes
+
+- [Drop support for Rails 7.1 #278](https://github.com/kufu/activerecord-bitemporal/pull/278)
+- [Drop support for Ruby 3.1 #277](https://github.com/kufu/activerecord-bitemporal/pull/277)
+
+### Added
+
+### Changed
+
+- [Support globalid 1.5.0 and deprecate older versions #295](https://github.com/kufu/activerecord-bitemporal/pull/295)
+
+### Deprecated
+
+- [Support globalid 1.5.0 and deprecate older versions #295](https://github.com/kufu/activerecord-bitemporal/pull/295)
+  - Support for globalid < 1.5.0 is deprecated and a warning is shown on load. It will be removed in 9.0.0.
+
+### Removed
+
+### Fixed
+
+- [Keep find and include? using bitemporal_id on Rails 8.2+ #287](https://github.com/kufu/activerecord-bitemporal/pull/287)
+- [Support Rails main in association scope and bind attribute building #281](https://github.com/kufu/activerecord-bitemporal/pull/281)
+
+### Chores
+
+- [Bump ruby/setup-ruby from 1.345.0 to 1.346.0 #297](https://github.com/kufu/activerecord-bitemporal/pull/297)
+- [Pin Dependabot schedule to Monday 08:00 JST #296](https://github.com/kufu/activerecord-bitemporal/pull/296)
+- [Bump rubygems/release-gem from 1.4.2 to 1.5.0 #294](https://github.com/kufu/activerecord-bitemporal/pull/294)
+- [Bump ruby/setup-ruby from 1.343.0 to 1.345.0 #293](https://github.com/kufu/activerecord-bitemporal/pull/293)
+- [Bump ruby/setup-ruby from 1.338.0 to 1.343.0 #291](https://github.com/kufu/activerecord-bitemporal/pull/291)
+- [Bump rubygems/release-gem from 1.4.1 to 1.4.2 #290](https://github.com/kufu/activerecord-bitemporal/pull/290)
+- [Bump ruby/setup-ruby from 1.336.0 to 1.338.0 #289](https://github.com/kufu/activerecord-bitemporal/pull/289)
+- [Lock workflow dependencies with gh-actions-lock #288](https://github.com/kufu/activerecord-bitemporal/pull/288)
+- [Bump ruby/setup-ruby from 1.335.0 to 1.336.0 #286](https://github.com/kufu/activerecord-bitemporal/pull/286)
+- [Bump ruby/setup-ruby from 1.329.0 to 1.335.0 #285](https://github.com/kufu/activerecord-bitemporal/pull/285)
+- [Use ActiveSupport.colorize_logging on Rails main in spec #284](https://github.com/kufu/activerecord-bitemporal/pull/284)
+- [Add rails-main to Appraisals for local testing #283](https://github.com/kufu/activerecord-bitemporal/pull/283)
+- [Bump ruby/setup-ruby from 1.328.0 to 1.329.0 #282](https://github.com/kufu/activerecord-bitemporal/pull/282)
+- [Bump ruby/setup-ruby from 1.327.0 to 1.328.0 #280](https://github.com/kufu/activerecord-bitemporal/pull/280)
+- [Update reviewers #279](https://github.com/kufu/activerecord-bitemporal/pull/279)
+- [Bump ruby/setup-ruby from 1.324.0 to 1.327.0 #276](https://github.com/kufu/activerecord-bitemporal/pull/276)
+- [Bump ruby/setup-ruby from 1.321.0 to 1.324.0 #275](https://github.com/kufu/activerecord-bitemporal/pull/275)
+- [Harden GitHub Actions workflows against npm supply-chain attacks #274](https://github.com/kufu/activerecord-bitemporal/pull/274)
+- [Bump rubygems/release-gem from 1.4.0 to 1.4.1 #273](https://github.com/kufu/activerecord-bitemporal/pull/273)
+- [Bump ruby/setup-ruby from 1.319.0 to 1.321.0 #272](https://github.com/kufu/activerecord-bitemporal/pull/272)
+- [Bump ruby/setup-ruby from 1.316.0 to 1.319.0 #271](https://github.com/kufu/activerecord-bitemporal/pull/271)
+- [Bump actions/checkout from 7.0.0 to 7.0.1 #270](https://github.com/kufu/activerecord-bitemporal/pull/270)
+- [Bump ruby/setup-ruby from 1.314.0 to 1.316.0 #269](https://github.com/kufu/activerecord-bitemporal/pull/269)
+
 ## 7.0.2
 
 ### Breaking Changes
